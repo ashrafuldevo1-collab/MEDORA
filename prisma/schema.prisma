@@ -1,0 +1,262 @@
+// MEDORA — Advanced Medical Center
+// Prisma schema (SQLite). List/array fields are stored as JSON strings.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============ AUTH ============
+
+model AdminUser {
+  id           String       @id @default(cuid())
+  email        String       @unique
+  passwordHash String
+  name         String
+  role         String       @default("ADMIN") // ADMIN | EDITOR
+  isActive     Boolean      @default(true)
+  lastLoginAt  DateTime?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  activityLogs ActivityLog[]
+}
+
+// ============ CORE MEDICAL ============
+
+model Department {
+  id           String       @id @default(cuid())
+  slug         String       @unique
+  nameEn       String
+  nameBn       String
+  taglineEn    String       @default("")
+  taglineBn    String       @default("")
+  descEn       String
+  descBn       String
+  icon         String       @default("Stethoscope") // lucide icon name
+  image        String
+  servicesEn   String       @default("[]") // JSON string[]
+  servicesBn   String       @default("[]") // JSON string[]
+  highlightsEn String       @default("[]") // JSON string[]
+  highlightsBn String       @default("[]") // JSON string[]
+  order        Int          @default(0)
+  isActive     Boolean      @default(true)
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  doctors      Doctor[]
+  appointments Appointment[]
+}
+
+model Doctor {
+  id                String        @id @default(cuid())
+  slug              String        @unique
+  nameEn            String
+  nameBn            String
+  specialtyEn       String
+  specialtyBn       String
+  designationEn     String
+  designationBn     String
+  qualificationsEn  String        @default("[]") // JSON string[]
+  qualificationsBn  String        @default("[]")
+  bioEn             String
+  bioBn             String
+  photo             String
+  departmentId      String
+  department        Department    @relation(fields: [departmentId], references: [id])
+  experienceYears   Int           @default(5)
+  consultationFee   Int           @default(800)
+  languages         String        @default("[]") // JSON string[]
+  locationEn        String        @default("")
+  locationBn        String        @default("")
+  rating            Float         @default(4.8)
+  reviewCount       Int           @default(0)
+  isFeatured        Boolean       @default(false)
+  isActive          Boolean       @default(true)
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+  schedules         DoctorSchedule[]
+  appointments      Appointment[]
+}
+
+model DoctorSchedule {
+  id          String   @id @default(cuid())
+  doctorId    String
+  doctor      Doctor   @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+  day         Int // 0=Sunday .. 6=Saturday
+  slots       String   @default("[]") // JSON ["09:00","09:30",...]
+  isAvailable Boolean  @default(true)
+
+  @@unique([doctorId, day])
+}
+
+model Patient {
+  id           String       @id @default(cuid())
+  phone        String       @unique
+  name         String
+  email        String?
+  createdAt    DateTime     @default(now())
+  lastLoginAt  DateTime?
+  appointments Appointment[]
+}
+
+model Appointment {
+  id              String                     @id @default(cuid())
+  reference       String                     @unique // e.g. MDR-20250101-8F3K
+  patientName     String
+  phone           String
+  email           String?
+  age             Int?
+  gender          String?
+  doctorId        String
+  doctor          Doctor                     @relation(fields: [doctorId], references: [id])
+  departmentId    String
+  department      Department                 @relation(fields: [departmentId], references: [id])
+  date            String // YYYY-MM-DD
+  time            String // HH:mm
+  type            String                     @default("IN_PERSON") // IN_PERSON | VIDEO | FOLLOW_UP
+  message         String?
+  status          String                     @default("PENDING") // PENDING | CONFIRMED | REJECTED | CANCEL_REQUESTED | CANCELLED | RESCHEDULE_REQUESTED | COMPLETED
+  cancelReason    String?
+  rescheduleDate  String?
+  rescheduleTime  String?
+  patientId       String?
+  patient         Patient?                   @relation(fields: [patientId], references: [id])
+  createdAt       DateTime                   @default(now())
+  updatedAt       DateTime                   @updatedAt
+  statusHistory   AppointmentStatusHistory[]
+  notifications   Notification[]
+
+  @@index([doctorId, date, time])
+  @@index([phone])
+  @@index([status])
+  @@index([date])
+}
+
+model AppointmentStatusHistory {
+  id            String      @id @default(cuid())
+  appointmentId String
+  appointment   Appointment @relation(fields: [appointmentId], references: [id], onDelete: Cascade)
+  status        String
+  note          String?
+  actor         String      @default("SYSTEM") // PATIENT | ADMIN | SYSTEM
+  createdAt     DateTime    @default(now())
+}
+
+// ============ CONTENT ============
+
+model HealthcareService {
+  id        String  @id @default(cuid())
+  titleEn   String
+  titleBn   String
+  descEn    String
+  descBn    String
+  icon      String  @default("Activity")
+  image     String?
+  category  String  @default("GENERAL") // GENERAL | DIAGNOSTIC | EMERGENCY
+  order     Int     @default(0)
+  isActive  Boolean @default(true)
+  createdAt DateTime @default(now())
+}
+
+model HealthPackage {
+  id            String  @id @default(cuid())
+  nameEn        String
+  nameBn        String
+  descEn        String
+  descBn        String
+  price         Int
+  originalPrice Int?
+  featuresEn    String  @default("[]") // JSON string[]
+  featuresBn    String  @default("[]")
+  image         String
+  isPopular     Boolean @default(false)
+  isActive      Boolean @default(true)
+  order         Int     @default(0)
+  createdAt     DateTime @default(now())
+}
+
+model Testimonial {
+  id         String  @id @default(cuid())
+  patientName String
+  locationEn String
+  locationBn String
+  contentEn  String
+  contentBn  String
+  rating     Int     @default(5)
+  photo      String?
+  isActive   Boolean @default(true)
+  order      Int     @default(0)
+  createdAt  DateTime @default(now())
+}
+
+model MedicalArticle {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  titleEn     String
+  titleBn     String
+  excerptEn   String
+  excerptBn   String
+  contentEn   String // paragraphs separated by \n\n
+  contentBn   String
+  categoryEn  String
+  categoryBn  String
+  image       String
+  author      String
+  readMinutes Int      @default(4)
+  publishedAt DateTime @default(now())
+  isFeatured  Boolean  @default(false)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model GalleryItem {
+  id         String  @id @default(cuid())
+  titleEn    String
+  titleBn    String
+  categoryEn String
+  categoryBn String
+  image      String
+  order      Int     @default(0)
+  isActive   Boolean @default(true)
+  createdAt  DateTime @default(now())
+}
+
+model Notification {
+  id            String      @id @default(cuid())
+  appointmentId String?
+  appointment   Appointment? @relation(fields: [appointmentId], references: [id], onDelete: Cascade)
+  audience      String      @default("PATIENT") // PATIENT | ADMIN
+  phone         String? // patient targeting by phone
+  titleEn       String
+  titleBn       String
+  bodyEn        String
+  bodyBn        String
+  type          String      @default("INFO") // INFO | SUCCESS | WARNING | ERROR
+  isRead        Boolean     @default(false)
+  createdAt     DateTime    @default(now())
+}
+
+model WebsiteSetting {
+  key     String  @id
+  valueEn String?
+  valueBn String?
+  value   String?
+  group   String  @default("GENERAL") // BRAND | HERO | CONTACT | SEO | SOCIAL | HOURS | THEME
+}
+
+model ActivityLog {
+  id         String     @id @default(cuid())
+  actorEmail String?
+  actor      String     @default("SYSTEM") // ADMIN email | PATIENT | SYSTEM
+  action     String // CREATED | UPDATED | DELETED | STATUS_CHANGED | LOGIN | ...
+  entity     String // DOCTOR | DEPARTMENT | APPOINTMENT | ...
+  entityId   String?
+  details    String?
+  adminUserId String?
+  adminUser  AdminUser? @relation(fields: [adminUserId], references: [id])
+  createdAt  DateTime   @default(now())
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "modern dental clinic dentist treating patient",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3bc5d1336000.png",
+      "caption": "",
+      "source": "Chesaning Family Dental",
+      "original_width": "1536px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/44cc842be79b.jpg",
+      "caption": "",
+      "source": "MySmile Dental Care",
+      "original_width": "1200px",
+      "original_height": "669px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/479e408ff86f.jpg",
+      "caption": "",
+      "source": "Modern Haus Dental",
+      "original_width": "1920px",
+      "original_height": "1281px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f333daf94a10.jpg",
+      "caption": "",
+      "source": "elementsdentalny.com",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/520d0853f038.jpg",
+      "caption": "",
+      "source": "River Rock Dental",
+      "original_width": "1200px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/57393c833aaa.jpg",
+      "caption": "",
+      "source": "Bonin Dental Care",
+      "original_width": "1600px",
+      "original_height": "900px"
+    }
+  ]
+}

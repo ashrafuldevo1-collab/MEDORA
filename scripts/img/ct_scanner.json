@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "CT scanner machine in hospital imaging room",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7a658f31f978.jpg",
+      "caption": "",
+      "source": "Blue Mountain Hospital District",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f385f5d5d1ca.png",
+      "caption": "",
+      "source": "AuntMinnie",
+      "original_width": "1200px",
+      "original_height": "675px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d2682a3201da.jpg",
+      "caption": "",
+      "source": "Leonardo.Ai",
+      "original_width": "1440px",
+      "original_height": "816px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3815434844a0.webp",
+      "caption": "",
+      "source": "Shared Medical Services",
+      "original_width": "1600px",
+      "original_height": "1238px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cae537360e7c.jpg",
+      "caption": "",
+      "source": "Horizon Hospital Thane",
+      "original_width": "1600px",
+      "original_height": "1067px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ce89a0d7d57b.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    }
+  ]
+}

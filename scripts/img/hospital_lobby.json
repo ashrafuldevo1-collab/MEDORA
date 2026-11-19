@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "luxury modern hospital lobby interior design",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ac02d21c801c.jpg",
+      "caption": "",
+      "source": "Healthcare Snapshots",
+      "original_width": "2000px",
+      "original_height": "1545px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/38f9b5e5a448.jpg",
+      "caption": "",
+      "source": "Pinterest",
+      "original_width": "1123px",
+      "original_height": "1110px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2d996ca92edc.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "890px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4f9468b37146.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bc035321540a.jpg",
+      "caption": "",
+      "source": "Perkins Eastman",
+      "original_width": "1154px",
+      "original_height": "710px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c5c90e100da2.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1320px",
+      "original_height": "1600px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "futuristic medical technology digital healthcare",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/73db443868ff.jpg",
+      "caption": "",
+      "source": "S3 Connected Health",
+      "original_width": "6235px",
+      "original_height": "3538px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e647813c0e5.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "891px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/088945eaf68f.jpg",
+      "caption": "",
+      "source": "Hospital Magazine",
+      "original_width": "1200px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/140d98e0ed16.jpg",
+      "caption": "",
+      "source": "DepositPhotos",
+      "original_width": "1600px",
+      "original_height": "1087px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c2a922e284c7.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e6b4c16dfe04.jpg",
+      "caption": "",
+      "source": "Plastics Today",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "MRI machine hospital room",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d2654191d0af.jpg",
+      "caption": "",
+      "source": "Revere Health",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/18620e4587fb.jpeg",
+      "caption": "",
+      "source": "Ackerman Cancer Center",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3a356d39b294.jpg",
+      "caption": "",
+      "source": "UT Southwestern Medical Center",
+      "original_width": "1600px",
+      "original_height": "732px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6de7ae9d9162.jpg",
+      "caption": "",
+      "source": "The Guardian",
+      "original_width": "1200px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0c033ae73faf.jpg",
+      "caption": "",
+      "source": "Post and Courier",
+      "original_width": "1200px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e79fe0cfb10b.jpeg",
+      "caption": "",
+      "source": "Pullman Regional Hospital",
+      "original_width": "1365px",
+      "original_height": "1365px"
+    }
+  ]
+}

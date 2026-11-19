@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "ambulance emergency medical service at night",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/721e1da1263a.jpg",
+      "caption": "",
+      "source": "guardianelitemedicalservices.com",
+      "original_width": "2560px",
+      "original_height": "1920px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cc587dfc8308.jpg",
+      "caption": "",
+      "source": "Fredonia Regional Hospital",
+      "original_width": "1055px",
+      "original_height": "815px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9e40c9425759.jpg",
+      "caption": "",
+      "source": "foxwall.org",
+      "original_width": "1920px",
+      "original_height": "826px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ff7715f040b1.jpg",
+      "caption": "",
+      "source": "Preferred EMS",
+      "original_width": "1536px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/47be3ae6df20.png",
+      "caption": "",
+      "source": "The Chicago Crusader",
+      "original_width": "1344px",
+      "original_height": "752px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b6184867083c.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    }
+  ]
+}

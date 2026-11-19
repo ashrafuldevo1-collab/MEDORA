@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "orthopedic doctor examining patient knee joint xray",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4c49b8b011d8.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1102px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/975b6252b00c.png",
+      "caption": "",
+      "source": "AuntMinnie",
+      "original_width": "1200px",
+      "original_height": "675px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6d47c20bcf4a.jpg",
+      "caption": "",
+      "source": "PMC - NIH",
+      "original_width": "896px",
+      "original_height": "1037px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bcdd30c01855.jpg",
+      "caption": "",
+      "source": "Applied Radiology",
+      "original_width": "800px",
+      "original_height": "1109px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1cf3cec16eeb.jpg",
+      "caption": "",
+      "source": "Springer Nature",
+      "original_width": "1200px",
+      "original_height": "1306px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9f6d5311ed3f.jpg",
+      "caption": "",
+      "source": "StepUp Joints",
+      "original_width": "1536px",
+      "original_height": "1024px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "cardiologist doctor examining patient heart health stethoscope",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5dac969bb53b.jpg",
+      "caption": "",
+      "source": "Children's Healthcare of Atlanta",
+      "original_width": "1440px",
+      "original_height": "748px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/31b1ada63ad8.png",
+      "caption": "",
+      "source": "UC Health",
+      "original_width": "1672px",
+      "original_height": "941px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9218c1eff7f8.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3f182a794f71.jpg",
+      "caption": "",
+      "source": "Hudson MD Group",
+      "original_width": "1254px",
+      "original_height": "836px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1c8c4034fab3.jpg",
+      "caption": "",
+      "source": "Parade",
+      "original_width": "2120px",
+      "original_height": "1193px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e729fbde3ef8.jpg",
+      "caption": "",
+      "source": "Yale Medicine",
+      "original_width": "1773px",
+      "original_height": "1773px"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-playfair);
+  --font-bangla: var(--font-hind);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.75rem;
+  /* MEDORA Light — Premium White, Charcoal, Deep Navy, Soft Grey, Medical Blue */
+  --background: #ffffff;
+  --foreground: #17212e;
+  --card: #ffffff;
+  --card-foreground: #17212e;
+  --popover: #ffffff;
+  --popover-foreground: #17212e;
+  --primary: #0b2545;
+  --primary-foreground: #f8fafc;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0b2545;
+  --muted: #f4f6f9;
+  --muted-foreground: #5b6b7c;
+  --accent: #1479bf;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --border: #e3e9f0;
+  --input: #dbe3ec;
+  --ring: #1479bf;
+  --chart-1: #1479bf;
+  --chart-2: #0b2545;
+  --chart-3: #38b2ac;
+  --chart-4: #f59e0b;
+  --chart-5: #8b5cf6;
+  --sidebar: #0b2545;
+  --sidebar-foreground: #c9d6e4;
+  --sidebar-primary: #1479bf;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #133355;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: #1479bf;
+}
+
+.dark {
+  /* MEDORA Dark — deep navy-charcoal */
+  --background: #0a1220;
+  --foreground: #e6ecf3;
+  --card: #101b2d;
+  --card-foreground: #e6ecf3;
+  --popover: #101b2d;
+  --popover-foreground: #e6ecf3;
+  --primary: #3b82c4;
+  --primary-foreground: #06101d;
+  --secondary: #16233a;
+  --secondary-foreground: #e6ecf3;
+  --muted: #131f33;
+  --muted-foreground: #93a5b9;
+  --accent: #4ea3e0;
+  --accent-foreground: #06101d;
+  --destructive: #f87171;
+  --border: rgba(148, 163, 184, 0.16);
+  --input: rgba(148, 163, 184, 0.22);
+  --ring: #4ea3e0;
+  --chart-1: #4ea3e0;
+  --chart-2: #64748b;
+  --chart-3: #38b2ac;
+  --chart-4: #f59e0b;
+  --chart-5: #a78bfa;
+  --sidebar: #0b1626;
+  --sidebar-foreground: #c9d6e4;
+  --sidebar-primary: #4ea3e0;
+  --sidebar-primary-foreground: #06101d;
+  --sidebar-accent: #14243b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(255, 255, 255, 0.07);
+  --sidebar-ring: #4ea3e0;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "liga" 1, "kern" 1;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* ---------- MEDORA typography ---------- */
+html[data-lang='bn'] body {
+  font-family: var(--font-hind), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+html[data-lang='bn'] .font-display {
+  font-family: var(--font-hind), serif;
+  letter-spacing: 0 !important;
+}
+
+/* ---------- Scrollbar styling (slim, elegant) ---------- */
+.scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 116, 139, 0.4) transparent;
+}
+.scroll-slim::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scroll-slim::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-slim::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 999px;
+}
+.scroll-slim::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+}
+.dark .scroll-slim {
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+.dark .scroll-slim::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ---------- Cinematic effects ---------- */
+@keyframes kenburns {
+  0% { transform: scale(1) translateY(0); }
+  50% { transform: scale(1.08) translateY(-1.5%); }
+  100% { transform: scale(1) translateY(0); }
+}
+.kenburns {
+  animation: kenburns 22s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(20, 121, 191, 0.45); }
+  70% { box-shadow: 0 0 0 14px rgba(20, 121, 191, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(20, 121, 191, 0); }
+}
+.pulse-ring {
+  animation: pulse-ring 2.4s ease-out infinite;
+}
+
+@keyframes ecg-line {
+  0% { stroke-dashoffset: 480; }
+  100% { stroke-dashoffset: 0; }
+}
+.ecg-line {
+  stroke-dasharray: 480;
+  animation: ecg-line 3.2s linear infinite;
+}
+
+.text-gradient-navy {
+  background: linear-gradient(120deg, #0b2545 20%, #1479bf 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.dark .text-gradient-navy {
+  background: linear-gradient(120deg, #cfe3f5 10%, #4ea3e0 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* ---------- Article body ---------- */
+.article-body p {
+  margin-bottom: 1.1rem;
+  line-height: 1.85;
+}
+.article-body h2 {
+  font-family: var(--font-playfair), serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 1.6rem 0 0.7rem;
+}
+html[data-lang='bn'] .article-body h2 {
+  font-family: var(--font-hind), sans-serif;
+}
+.article-body ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+  margin-bottom: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ---------- Utility ---------- */
+.container-x {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 640px) {
+  .container-x { padding-inline: 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .container-x { padding-inline: 2rem; }
+}
+
+.card-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 44px -18px rgba(11, 37, 69, 0.35);
+}
+
+.img-zoom {
+  overflow: hidden;
+}
+.img-zoom img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.img-zoom:hover img {
+  transform: scale(1.06);
+}

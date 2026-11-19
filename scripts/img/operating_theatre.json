@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "surgeons team working in modern operating theatre",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/12b806571e91.jpg",
+      "caption": "",
+      "source": "DVIDS",
+      "original_width": "1000px",
+      "original_height": "1334px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ea9d160b55f6.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1500px",
+      "original_height": "1092px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9d9a972feb8a.jpg",
+      "caption": "",
+      "source": "DepositPhotos",
+      "original_width": "1600px",
+      "original_height": "1167px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/21338ff41cc1.png",
+      "caption": "",
+      "source": "Residency Advisor",
+      "original_width": "1600px",
+      "original_height": "873px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/69aa94152a4a.jpeg",
+      "caption": "",
+      "source": "Pexels",
+      "original_width": "4417px",
+      "original_height": "6626px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c8dcf18cc612.jpeg",
+      "caption": "",
+      "source": "ONELearning Healthcare",
+      "original_width": "1200px",
+      "original_height": "800px"
+    }
+  ]
+}

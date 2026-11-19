@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "modern hospital building exterior architecture glass facade",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/aa5f39e974d6.jpg",
+      "caption": "",
+      "source": "gb&d magazine",
+      "original_width": "1200px",
+      "original_height": "801px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/61e95cbb82d3.jpg",
+      "caption": "",
+      "source": "Safti First",
+      "original_width": "1413px",
+      "original_height": "2560px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/502b9e9fc877.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1002px",
+      "original_height": "1390px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8773a711027d.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "1070px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/27778aa46189.jpg",
+      "caption": "",
+      "source": "Unsplash",
+      "original_width": "3000px",
+      "original_height": "2000px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/170073cd028b.jpg",
+      "caption": "",
+      "source": "blog.veluxusa.com",
+      "original_width": "1500px",
+      "original_height": "2000px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "doctor supporting cancer patient in hospital",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e77b1e054e44.png",
+      "caption": "",
+      "source": "UC Health",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f53c3e53d801.jpg",
+      "caption": "",
+      "source": "Direct Relief",
+      "original_width": "1280px",
+      "original_height": "720px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0fe448205c35.jpg",
+      "caption": "",
+      "source": "Cancer Care Northwest",
+      "original_width": "1600px",
+      "original_height": "731px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2da2ee955ba0.jpg",
+      "caption": "",
+      "source": "UBC Science - The University of British Columbia",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/467e8f95e12f.png",
+      "caption": "",
+      "source": "Everhope Oncology",
+      "original_width": "1672px",
+      "original_height": "941px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9c757a453aea.jpeg",
+      "caption": "",
+      "source": "UC Health",
+      "original_width": "1749px",
+      "original_height": "1080px"
+    }
+  ]
+}

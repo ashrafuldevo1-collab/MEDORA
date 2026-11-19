@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "professional male doctor portrait white coat smiling hospital",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e307fb1c1515.jpg",
+      "caption": "",
+      "source": "123RF",
+      "original_width": "866px",
+      "original_height": "1300px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3d0437c93917.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "957px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/20cffb951c6b.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1157px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/537b5756d6be.jpg",
+      "caption": "",
+      "source": "Dr. Mostapha",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d1ba6eb8592d.jpg",
+      "caption": "",
+      "source": "Houston Methodist",
+      "original_width": "1920px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/12f3a4a13c50.jpg",
+      "caption": "",
+      "source": "Leonardo.Ai",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    }
+  ]
+}

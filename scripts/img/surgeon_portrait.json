@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "confident surgeon portrait in scrubs",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/699f38a9d89e.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cf4d97bdfb27.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "908px",
+      "original_height": "1390px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2a9ed8179274.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1162px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a473a8e785a2.jpg",
+      "caption": "",
+      "source": "77 Plastic Surgery",
+      "original_width": "1280px",
+      "original_height": "1476px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/151aa2d3c341.jpg",
+      "caption": "",
+      "source": "StockCake",
+      "original_width": "1456px",
+      "original_height": "816px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/50a7cc43d241.jpg",
+      "caption": "",
+      "source": "VectorStock",
+      "original_width": "820px",
+      "original_height": "1080px"
+    }
+  ]
+}

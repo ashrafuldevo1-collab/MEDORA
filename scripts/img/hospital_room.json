@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "modern private hospital patient room interior",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/271a5b25f541.jpg",
+      "caption": "",
+      "source": "Sketchup CGtips",
+      "original_width": "1600px",
+      "original_height": "1015px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bf47f50acefd.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/747223e8609e.jpg",
+      "caption": "",
+      "source": "Deposit Photos",
+      "original_width": "1600px",
+      "original_height": "1300px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/580d3e7b8cb6.jpeg",
+      "caption": "",
+      "source": "Architonic",
+      "original_width": "2000px",
+      "original_height": "1333px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bbc557d95f19.jpg",
+      "caption": "",
+      "source": "Medibank",
+      "original_width": "1067px",
+      "original_height": "800px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6f9c749a499b.jpg",
+      "caption": "",
+      "source": "Asian Hospital and Medical Center",
+      "original_width": "1546px",
+      "original_height": "1031px"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "doctor with pregnant woman maternity ultrasound care",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bc010d28ddbe.jpg",
+      "caption": "",
+      "source": "Unsplash",
+      "original_width": "3000px",
+      "original_height": "2003px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fb0f87ed0400.jpg",
+      "caption": "",
+      "source": "iStock",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c7b58bea27a2.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1001px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/eecc5523fd9f.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1157px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/71812341d830.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "953px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0cf77fea769b.jpeg",
+      "caption": "",
+      "source": "Nemours Children's Health",
+      "original_width": "1280px",
+      "original_height": "1280px"
+    }
+  ]
+}

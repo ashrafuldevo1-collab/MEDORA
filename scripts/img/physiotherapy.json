@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "physiotherapist rehabilitation exercise with patient",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e84cf2da94aa.jpg",
+      "caption": "",
+      "source": "RS Premier Bintaro",
+      "original_width": "1203px",
+      "original_height": "803px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fdfe9e6e49b2.jpg",
+      "caption": "",
+      "source": "Центр функціонального відновлення - PhysioSpace",
+      "original_width": "2560px",
+      "original_height": "1440px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cad343b14310.jpg",
+      "caption": "",
+      "source": "Sukino Healthcare",
+      "original_width": "1536px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/00bfc96f805e.jpg",
+      "caption": "",
+      "source": "UK Scrub Supply",
+      "original_width": "1600px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9049bf4f7489.jpg",
+      "caption": "",
+      "source": "Southgate Physio",
+      "original_width": "2560px",
+      "original_height": "2560px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bbc57841b9e3.jpg",
+      "caption": "",
+      "source": "Physio.co.uk",
+      "original_width": "5184px",
+      "original_height": "3456px"
+    }
+  ]
+}

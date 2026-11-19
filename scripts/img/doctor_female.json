@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "query": "female doctor with stethoscope portrait",
+  "count": 6,
+  "ranked": false,
+  "captioned_count": 0,
+  "results": [
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/94d91de0d1c6.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "866px",
+      "original_height": "1390px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/39e58c247888.jpg",
+      "caption": "",
+      "source": "DepositPhotos",
+      "original_width": "1531px",
+      "original_height": "1700px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d62d373a4541.png",
+      "caption": "",
+      "source": "Easy-Peasy.AI",
+      "original_width": "2048px",
+      "original_height": "2048px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2253ab88932b.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1600px",
+      "original_height": "1157px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a47aa375d336.png",
+      "caption": "",
+      "source": "Rawpixel",
+      "original_width": "800px",
+      "original_height": "1153px"
+    },
+    {
+      "original_url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/40b510f76d09.jpg",
+      "caption": "",
+      "source": "Dreamstime",
+      "original_width": "1068px",
+      "original_height": "1690px"
+    }
+  ]
+}
