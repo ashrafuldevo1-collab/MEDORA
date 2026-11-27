@@ -52,3 +52,16 @@ prompt
 server.log
 # Skills directory
 /skills/
+# sandbox / scratch (not part of the MEDORA project)
+/upload/
+/tool-results/
+/download/
+/.zscripts/
+/examples/
+/mini-services/
+/tests/
+/Caddyfile
+/scripts/*.png
+/scripts/*.sh
+/scripts/gen-image-map.ts
+/scripts/queries.txt

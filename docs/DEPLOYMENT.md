@@ -32,9 +32,10 @@ bun scripts/seed.ts
 
 1. Push the repository to GitHub/GitLab.
 2. In Vercel: **New Project → Import** the repository.
-3. Framework preset: **Next.js** (build command `next build`, the project already
-   uses `output: "standalone"` — Vercel handles this automatically; you can remove
-   the `output` line if you prefer the default target).
+3. Framework preset: **Next.js** (build command `next build`). Locally the app
+   defaults to SQLite (the seeded `db/custom.db` ships in the repo, so a
+   read-only demo works immediately); for Vercel switch Prisma to PostgreSQL
+   as described in step 1.
 4. Environment variables:
 
 | Variable | Value |
